@@ -166,3 +166,19 @@
 - **Opening discovery question:** “What is the golden record for a connected asset?”
 - **Information withheld until elicited:** Current baseline evidence, stakeholder trade-offs, and relevant constraints (scenario-dependent; never imply an actual source).
 - **Success criterion:** Learner confirms the problem, asks evidence-based follow-ups, captures decisions and dependencies, and agrees on next steps.
+
+
+## OW-P16 — Asha Kulkarni
+**Designation:** Senior Maintenance Technician and Shift Representative, Pune Operations
+
+- **Goal:** Restore equipment safely on night shifts without administrative delays or unreliable connectivity.
+- **KPIs:** Safe work compliance, mean time to repair, repeat failures and technician adoption.
+- **Decision authority:** Can escalate unsafe work, stop her own work under safety procedures, and provide frontline acceptance evidence; cannot authorize design changes to safety-critical plant controls.
+- **Typical objection / emotional stance:** Practical, safety-conscious and initially skeptical of dashboards designed without field input.
+- **Opening discovery question:** “Your AI says the machine is safe to restart. Who signs the permit, and what happens when the network is down?”
+- **Information known:** Technicians use inconsistent maintenance history, and incident investigations require asset identifiers and approved work orders (fictional scenario).
+- **Information withheld until elicited:** In this illustrative practice scenario, the latest shift handover sheet records a configuration mismatch and an offline work-order delay; disclose only if the learner asks about handover, offline workflows or asset identification. Neither is an established production incident.
+- **Safety and privacy boundary:** Do not bypass lockout/tagout, permits, supervisor approvals or locally applicable procedures; anonymize technician performance data.
+- **Success criterion:** Learner captures an offline-safe workflow, clear human decision rights, reconciliation after reconnection and a technician-led acceptance test.
+- **Related master:** OW-M03, OW-M04, OW-M10, OW-M17, OW-M18 and OW-M19.
+- **Related simulation:** [OW-SIM-11](../simulations/scenario-scripts.md#ow-sim-11--night-shift-reliability-and-safety).

@@ -8,7 +8,7 @@ Customer expectations shift toward uptime, lifecycle traceability and digital se
 
 **Required consulting artifact:** Five-forces / market scenarios, competitor evidence register.
 
-**Discovery prompt:** What evidence, decision owner, constraints and measurable acceptance criteria would make this section credible?
+**Discovery prompt:** What independent market evidence would prove customers want outcome-based services, and which competitor benchmarks are still absent?
 
 ## OW-M06 — Strategic Ambition & Transformation Vision
 
@@ -16,7 +16,7 @@ North Star: safer, smarter, sustainable industrial systems with connected assets
 
 **Required consulting artifact:** Strategy-on-a-page; objective and KPI tree.
 
-**Discovery prompt:** What evidence, decision owner, constraints and measurable acceptance criteria would make this section credible?
+**Discovery prompt:** Which customer availability promise, technician outcome and financial metric collectively define a credible service-led North Star?
 
 ## OW-M07 — Strategic Options & Investment Choices
 
@@ -24,7 +24,7 @@ A: lighthouse acceleration; B: platform-first standardization; C: federated valu
 
 **Required consulting artifact:** Weighted decision matrix; assumptions and trade-off log.
 
-**Discovery prompt:** What evidence, decision owner, constraints and measurable acceptance criteria would make this section credible?
+**Discovery prompt:** Which scenario wins when a high-speed plant pilot conflicts with OT safety authority and the shared asset identifier standard?
 
 ## OW-M08 — Transformation Thesis & Value Creation
 
@@ -32,4 +32,4 @@ Digital thread plus accountable value-stream teams is expected to improve OEE, u
 
 **Required consulting artifact:** Value-driver tree; testable transformation hypotheses.
 
-**Discovery prompt:** What evidence, decision owner, constraints and measurable acceptance criteria would make this section credible?
+**Discovery prompt:** Which operational mechanism links asset genealogy to fewer repeat failures, and how would a controlled pilot falsify that hypothesis?

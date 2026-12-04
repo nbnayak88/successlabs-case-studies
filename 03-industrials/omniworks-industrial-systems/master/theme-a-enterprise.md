@@ -20,7 +20,7 @@ Five revenue segments: automation 27%, aerospace and defence 23%, mobility 19%, 
 
 ## OW-M03 — Enterprise Ecosystem & Stakeholders
 
-Stakeholders span executive council, plant leaders, technicians, suppliers, industrial customers and regulatory/assurance actors. Use OW-P01–OW-P15 as fictional interview roles.
+Stakeholders span executive council, plant leaders, technicians, suppliers, industrial customers and regulatory/assurance actors. Use OW-P01–OW-P16 as fictional interview roles.
 
 **Required consulting artifact:** Stakeholder influence/interest map; ecosystem dependencies; [persona directory](../personas/README.md).
 

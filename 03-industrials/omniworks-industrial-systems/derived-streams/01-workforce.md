@@ -25,3 +25,8 @@
 ## HR07 Autonomous payroll — domain case, 2026-12-04
 
 [HR07 domain case](hr/hr07-payroll.md) · synthetic teaching case adapted from the Energy structure.
+
+
+## HR08 Workforce time and operations — domain case, 2026-12-04
+
+[HR08 domain case](hr/hr08-time-absence.md) · synthetic teaching case adapted from the Energy structure.

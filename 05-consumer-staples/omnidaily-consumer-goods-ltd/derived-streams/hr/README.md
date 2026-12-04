@@ -5,3 +5,4 @@
 
 [Workforce blueprint](../01-workforce.md)
 - [HR07 — Autonomous payroll](hr07-payroll.md) (synthetic, 2026-12-04)
+- [HR08 — Workforce time and operations](hr08-time-absence.md) (synthetic, 2026-12-04)

@@ -8,7 +8,7 @@ Product Engineering L2→L4; Manufacturing Operations L2→L4; Asset Lifecycle S
 
 **Required consulting artifact:** Capability map, ownership, maturity heatmap and gap register.
 
-**Discovery prompt:** What evidence, decision owner, constraints and measurable acceptance criteria would make this section credible?
+**Discovery prompt:** Which business capability owns asset configuration, firmware genealogy, installed-base service and supplier-quality traceability?
 
 ## OW-M10 — Value Streams & Process Architecture
 
@@ -16,7 +16,7 @@ Design→Source→Build→Commission→Operate→Maintain→Upgrade→Recycle; f
 
 **Required consulting artifact:** Value stream stage maps, APQC-aligned process inventory and BPMN candidates.
 
-**Discovery prompt:** What evidence, decision owner, constraints and measurable acceptance criteria would make this section credible?
+**Discovery prompt:** Draw Engineer-to-Product and Asset-to-Outcome swimlanes: where does an engineering revision become a technician-ready service record?
 
 ## OW-M11 — Target Operating Model & Organization
 
@@ -24,7 +24,7 @@ Move from siloed product functions to cross-functional value-stream accountabili
 
 **Required consulting artifact:** TOM canvas, RACI, governance and decision rights.
 
-**Discovery prompt:** What evidence, decision owner, constraints and measurable acceptance criteria would make this section credible?
+**Discovery prompt:** When plant management and enterprise IT disagree about an OT data connection, who approves, who can veto and who records the exception?
 
 ## OW-M12 — Enterprise Architecture & Digital Enablement
 
@@ -32,4 +32,4 @@ Conceptual target: PLM/ERP/MES/EAM/FSM and customer portals linked through APIs/
 
 **Required consulting artifact:** TOGAF architecture vision, ArchiMate conceptual model, data/app/technology/security crosswalk. Technology products named in Notion are illustrative candidates, not approved procurement choices.
 
-**Discovery prompt:** What evidence, decision owner, constraints and measurable acceptance criteria would make this section credible?
+**Discovery prompt:** Which system is authoritative for design BOM, serial configuration, quality certificate, work order and customer uptime measurement?

@@ -1,5 +1,6 @@
 # OmniGrid Utilities — HR studio
 
 - [HR05 — Compensation and variable pay](hr05-rewards-variable-pay.md) (synthetic, 2026-12-04)
+- [HR06 — Learning and mobility](hr06-learning-mobility.md) (synthetic, 2026-12-04)
 
 [Workforce blueprint](../01-workforce.md)

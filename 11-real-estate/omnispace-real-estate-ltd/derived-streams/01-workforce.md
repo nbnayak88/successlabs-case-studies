@@ -25,3 +25,8 @@ HR01 adopts a clearly labelled synthetic India pilot: 120 direct employees, 20 e
 ## HR05 Compensation and variable pay — domain case, 2026-12-04
 
 [HR05 domain case](hr/hr05-rewards-variable-pay.md) · synthetic teaching case adapted from the Energy structure.
+
+
+## HR06 Learning and mobility — domain case, 2026-12-04
+
+[HR06 domain case](hr/hr06-learning-mobility.md) · synthetic teaching case adapted from the Energy structure.

@@ -1,6 +1,6 @@
 # OmniWorks — Learning & Presentation Resources
 
-> **Resource registry / placeholders only.** No Gamma deck, Kahoot quiz, Canva design, video, or Yoodli session has been created or published yet. Add the real URLs after the assets are reviewed and published.
+> **Resource registry / placeholders only.** No Gamma deck, Kahoot quiz, Canva design, video, or Yoodli session has been created or published yet. A pre-existing Notion case page is available; its entire long-form research is not a validated mirror of every GitHub file. Add the real URLs after the assets are reviewed and published.
 
 **Canonical case:** [Executive One-Pager](../executive-one-pager.md) · [Master Case Study](../master/README.md) · [Hero Story](../hero-story.md) · [Persona Cards](../personas/persona-cards.md)
 
@@ -12,7 +12,7 @@
 | OW-R04 | Yoodli AI | CEO discovery simulation | Planned | **TBD — Yoodli session URL** |
 | OW-R05 | Yoodli AI | Requirements elicitation and stakeholder role-play | Planned | **TBD — Yoodli session URL** |
 | OW-R06 | PowerPoint | Editable executive briefing slides | Planned | **TBD — PPTX file path** |
-| OW-R07 | Notion | Published knowledge-management case-study hub | Planned | **TBD — synchronized Notion page URL** |
+| OW-R07 | Notion | Knowledge-management reading page; GitHub-first targeted updates | Existing page; manual alignment | [OmniWorks Notion KM page](https://app.notion.com/p/d1579523dadb48fea5a6319f072ef755) |
 | OW-R08 | Miro / FigJam | Capability, value stream and transformation workshop board | Planned | **TBD — board URL** |
 | OW-R09 | ArchiMate / diagrams | Business and technology architecture views | Planned | **TBD — model repository path** |
 | OW-R10 | LMS (HUB / SCHOOL) | Embedded case study, resources and simulations | Planned | **TBD — course URL** |

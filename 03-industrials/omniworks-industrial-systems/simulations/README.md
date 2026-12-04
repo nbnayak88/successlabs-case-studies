@@ -21,6 +21,8 @@
 | OW-SIM-08 | Supplier quality discovery | OW-P14 Noor Al-Farsi, OW-P08 Chen Wei | Elicit batch traceability and governance |
 | OW-SIM-09 | Certification-style architecture oral exam | OW-P11 Hannah Fischer | Explain TOGAF/BIZBOK/BABOK/DAMA application |
 | OW-SIM-10 | Behavioral/consulting interview | OW-P02 Arjun Mehta | Present a STAR case with explicit hypothetical actions |
+| OW-SIM-11 | Night-shift reliability and safety | OW-P16 Asha Kulkarni, OW-P04 Lukas Weber | Elicit safe offline maintenance and acceptance criteria |
+| OW-SIM-12 | Outcome-based service contract negotiation | OW-P09 Isabel Torres, OW-P13 Elena Brooks, OW-P03 Sofia Laurent | Define auditable uptime commitments and commercial guardrails |
 
 ## Yoodli-ready copy/paste starter prompt
 > You are **[fictional persona name, ID and designation]** at OmniWorks Industrial Systems Ltd., a fictional industrial enterprise. Conduct **[scenario ID]** with me as **[learner role]**. Stay in character. Start with one challenging opening question, ask realistic follow-ups, reveal details only if I elicit them, and challenge assumptions. Do not invent confirmed business facts beyond the provided case. After the role-play, score me against the rubric and give specific improvement actions. This is practice, not an official certification assessment.

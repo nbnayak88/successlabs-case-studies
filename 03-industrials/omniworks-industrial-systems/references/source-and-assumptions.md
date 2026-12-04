@@ -20,5 +20,8 @@
 | OW-Q05 | The 9P4V and seven-theme materials overlap the master narrative. | Derive and cross-link; preserve full source in Notion until verified migration. |
 | OW-Q06 | Scope of 61 facilities includes plants, engineering centers and assembly sites. | Clarify plant-only count in the fictional fact sheet. |
 
+| OW-Q07 | Canonical GitHub has 16 personas and 12 simulations; Notion previously linked to the 15-person edition. | GitHub is authoritative; update only concise Notion navigation and add a versioned quality note; preserve all original research. |
+| OW-Q08 | Notion-only airline subsidiary and legal-entity design proposal appears on the knowledge page but not in this GitHub master. | Preserve in Notion as an unadopted proposal. Do not promote to canonical entity baseline or modify the USD575M financial envelope without explicit GitHub revision. |
+
 ## Confidentiality and publishing
 The GitHub content contains only a fictional case narrative, invented personas, illustrative design options and learning prompts. No actual customer names, supplier-project pairings, screenshots or internal identifiers should be added. Future Notion publication should be one-way GitHub → Notion unless a conflict-resolution policy is agreed.

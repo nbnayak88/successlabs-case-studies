@@ -10,3 +10,8 @@
 - **Certification / interview use:** Create original scenario questions and hypothetical STAR examples grounded in the master; do not claim official exam affiliation or actual project experience.
 
 **Do not duplicate master facts.** Link to [master](../master/README.md), [personas](../personas/README.md), [simulations](../simulations/README.md) and [hero story](../hero-story.md).
+
+
+## HR05 Compensation and variable pay — domain case, 2026-12-04
+
+[HR05 domain case](hr/hr05-rewards-variable-pay.md) · synthetic teaching case adapted from the Energy structure.

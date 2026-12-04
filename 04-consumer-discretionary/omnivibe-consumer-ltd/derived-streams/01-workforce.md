@@ -13,3 +13,8 @@
 [13 existing HR child cases](../references/notion-child-cases.md): source links preserved; child contents not audited.
 
 [Master](../master/README.md) · [Simulations](../simulations/README.md) · [Personas](../personas/README.md)
+
+
+## HR05 Compensation and variable pay — domain case, 2026-12-04
+
+[HR05 domain case](hr/hr05-rewards-variable-pay.md) · synthetic teaching case adapted from the Energy structure.

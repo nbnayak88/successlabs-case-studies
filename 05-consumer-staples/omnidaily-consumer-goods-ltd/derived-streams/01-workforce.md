@@ -38,3 +38,8 @@
 ## HR09 Workforce intelligence — domain case, 2026-12-04
 
 [HR09 domain case](hr/hr09-people-analytics.md) · synthetic teaching case adapted from the Energy structure.
+
+
+## HR10 Digital employee experience — domain case, 2026-12-04
+
+[HR10 domain case](hr/hr10-employee-experience.md) · synthetic teaching case adapted from the Energy structure.

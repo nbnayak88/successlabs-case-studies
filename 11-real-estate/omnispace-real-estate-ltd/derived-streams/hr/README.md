@@ -7,3 +7,4 @@
 - [HR07 — Autonomous payroll](hr07-payroll.md) (synthetic, 2026-12-04)
 - [HR08 — Workforce time and operations](hr08-time-absence.md) (synthetic, 2026-12-04)
 - [HR09 — Workforce intelligence](hr09-people-analytics.md) (synthetic, 2026-12-04)
+- [HR10 — Digital employee experience](hr10-employee-experience.md) (synthetic, 2026-12-04)

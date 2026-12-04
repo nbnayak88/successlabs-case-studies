@@ -8,7 +8,7 @@ Top risks: OT disruption, cyber exposure, engineering IP leakage, model errors, 
 
 **Required consulting artifact:** ISO31000-style risk register, NIST/ISO security control mapping, assurance cases.
 
-**Discovery prompt:** What evidence, decision owner, constraints and measurable acceptance criteria would make this section credible?
+**Discovery prompt:** Can a cloud-side failure or compromised sensor force unsafe plant action? Show enforceable OT trust boundaries and human approvals.
 
 ## OW-M18 — Workforce, Leadership & Change Adoption
 
@@ -16,7 +16,7 @@ Field technicians need contextual diagnostics; plant teams need safe workflows; 
 
 **Required consulting artifact:** Change-impact assessment, persona journeys, skill matrix, training and communications plan.
 
-**Discovery prompt:** What evidence, decision owner, constraints and measurable acceptance criteria would make this section credible?
+**Discovery prompt:** How will night-shift technicians and contractor personnel complete training without compromising coverage or inflating adoption numbers?
 
 ## OW-M19 — Delivery Readiness & Transformation Execution
 
@@ -24,4 +24,4 @@ Start with traceable pilots: confirm data quality, OT boundaries, field workflow
 
 **Required consulting artifact:** Readiness checklist, experiment charter, acceptance criteria, pilot evidence and release gates.
 
-**Discovery prompt:** What evidence, decision owner, constraints and measurable acceptance criteria would make this section credible?
+**Discovery prompt:** What evidence closes the pilot gate for service history, offline operation, safety, cybersecurity, customer acceptance and benefits?

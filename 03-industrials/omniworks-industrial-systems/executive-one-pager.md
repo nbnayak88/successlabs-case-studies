@@ -61,6 +61,6 @@
 **Simulation hook (Yoodli):** *“Why should the board believe this will produce a connected industrial enterprise instead of another expensive technology program?”* — Dr. Maya Richter, fictional CEO.
 
 ---
-**Reuse:** [Hero Story](hero-story.md) · [15 Persona Cards](personas/persona-cards.md) · [22-Section Master](master/README.md) · [Yoodli Scenarios](simulations/README.md) · [Resources](resources/README.md).
+**Reuse:** [Hero Story](hero-story.md) · [16 Persona Cards](personas/persona-cards.md) · [22-Section Master](master/README.md) · [Yoodli Scenarios](simulations/README.md) · [Resources](resources/README.md).
 
 **Evidence policy:** All enterprise details, personas, incidents and figures are fictional or illustrative; future KPI values are targets. Adapted from the [OmniWorks Notion source](https://app.notion.com/p/d1579523dadb48fea5a6319f072ef755). **GitHub is the canonical source of truth; Notion and LMS are downstream consumers.**

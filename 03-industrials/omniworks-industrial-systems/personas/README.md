@@ -19,6 +19,7 @@
 | OW-P13 | Elena Brooks | VP Asset Reliability, fictional transport customer | External customer | Reliability and accountability |
 | OW-P14 | Noor Al-Farsi | Supplier Quality Director, fictional component partner | External ecosystem partner | Traceability and shared data |
 | OW-P15 | Dr. Leila Haddad | Head of Data Governance & AI | Data and AI stewardship | Data quality and model assurance |
+| OW-P16 | Asha Kulkarni | Senior Maintenance Technician and Shift Representative, Pune | Frontline reliability and safe work | Shift reality versus digital rollout assumptions |
 
 ## Mandatory persona contract
 Every role-play must declare **persona ID, designation, goal, decision authority, KPIs, pain points, information known, information withheld, likely objections, emotional stance, and evaluation criteria**. Do not assume all personas know the same facts.

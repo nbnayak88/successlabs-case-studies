@@ -8,7 +8,7 @@ OmniWorks is a fictional global industrial equipment and lifecycle-services ente
 
 **Required consulting artifact:** Enterprise fact sheet; GICS03 profile; industrial footprint and scope glossary.
 
-**Discovery prompt:** What evidence, decision owner, constraints and measurable acceptance criteria would make this section credible?
+**Discovery prompt:** Which entity owns each supported installed asset, and how will a learner distinguish the 61 mixed facilities from actual production plants?
 
 ## OW-M02 — Business Model & Economic Engine
 
@@ -16,7 +16,7 @@ Five revenue segments: automation 27%, aerospace and defence 23%, mobility 19%, 
 
 **Required consulting artifact:** Revenue mix and margin drivers; business model canvas; unit economics hypotheses.
 
-**Discovery prompt:** What evidence, decision owner, constraints and measurable acceptance criteria would make this section credible?
+**Discovery prompt:** What prevents the industrial automation service offer from cannibalizing product margins, and which customer cohorts could support uptime contracting?
 
 ## OW-M03 — Enterprise Ecosystem & Stakeholders
 
@@ -24,7 +24,7 @@ Stakeholders span executive council, plant leaders, technicians, suppliers, indu
 
 **Required consulting artifact:** Stakeholder influence/interest map; ecosystem dependencies; [persona directory](../personas/README.md).
 
-**Discovery prompt:** What evidence, decision owner, constraints and measurable acceptance criteria would make this section credible?
+**Discovery prompt:** Who owns equipment serial, engineering revision, supplier lot and warranty data across manufacturer, supplier and customer?
 
 ## OW-M04 — Current-State Performance & Problem Diagnosis
 
@@ -32,4 +32,4 @@ Fragmented PLM/ERP/MES/EAM/FSM information; reactive field maintenance; variable
 
 **Required consulting artifact:** Issue tree, pain-point register, baseline evidence request list.
 
-**Discovery prompt:** What evidence, decision owner, constraints and measurable acceptance criteria would make this section credible?
+**Discovery prompt:** For Elena Brooks's repeat transport failure, which evidence separates configuration defects, supplier quality, maintenance error and missing telemetry?

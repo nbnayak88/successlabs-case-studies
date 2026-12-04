@@ -33,3 +33,8 @@
 ## HR08 Workforce time and operations — domain case, 2026-12-04
 
 [HR08 domain case](hr/hr08-time-absence.md) · synthetic teaching case adapted from the Energy structure.
+
+
+## HR09 Workforce intelligence — domain case, 2026-12-04
+
+[HR09 domain case](hr/hr09-people-analytics.md) · synthetic teaching case adapted from the Energy structure.

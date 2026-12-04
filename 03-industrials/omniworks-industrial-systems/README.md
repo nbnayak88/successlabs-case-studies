@@ -3,6 +3,14 @@
 > **Fictional learning enterprise · GICS 03 Industrials · Version 1.0 · 19 October 2026**
 > All people, company information, budgets, results and events are fictional or illustrative. This is not an account of an actual client. The case is designed for enterprise transformation, Yoodli AI role-play, certification preparation and interviews.
 
+## Energy-benchmark quality contract — 4 December 2026
+- **22 master sections:** OW-M01–OW-M22, each with a specific industrial discovery question and consulting artifact.
+- **16 fictional personas:** OW-P01–OW-P16, with distinct decision authority, goals, KPI lenses, objections, known and withheld discovery evidence. Existing OW-P01–OW-P15 identities are preserved. OW-P16 Asha Kulkarni is an explicitly illustrative frontline addition.
+- **12 Yoodli-ready scenarios:** OW-SIM-01–OW-SIM-12, including night-shift safety and outcome-based service negotiation. Scripts are training materials, not hosted sessions.
+- **Seven enterprise streams:** workforce, customer experience, finance, procurement, supply chain, business transformation and leadership.
+- **Governance:** GitHub → Notion. Notion-only proposed airlines/legal-entity design is not accepted into the canonical master without an explicit GitHub change and revised financial/operating scope.
+- **Acceptance and gaps:** [Energy-parity quality assurance](quality-assurance-2026-12-04.md) and [GitHub-first projection contract](sync/README.md).
+
 ## Executive quick access
 - [Executive one-page case study](executive-one-pager.md) — board-ready case synopsis.
 - [Resources registry](resources/README.md) — Gamma AI, Kahoot, Canva, Yoodli, PPT, Notion and LMS placeholders.
@@ -45,4 +53,4 @@ Industrial Automation 27%; Aerospace & Defence Systems 23%; Transport & Mobility
 - Every persona is fictional and has a stable ID. Role-play scripts are simulations, not real transcripts.
 - Facts are tagged **Fictional case baseline**, **Illustrative assumption**, **Target**, **Hypothesis**, or **Unvalidated**.
 - Do not publish actual client documents, internal URLs, identifiable supplier relationships, or confidential source screenshots.
-- No Notion synchronization or GitHub Pages deployment is configured yet.
+- GitHub is authoritative. The existing [Notion KM page](https://app.notion.com/p/d1579523dadb48fea5a6319f072ef755) is a downstream reading experience; manual targeted projection does not constitute automated synchronization. GitHub Pages deployment is not verified.

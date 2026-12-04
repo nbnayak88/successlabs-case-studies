@@ -64,3 +64,28 @@
 - **Opening:** “Tell me about a time you reconciled competing stakeholder requirements.”
 - **Expected response:** STAR format using a clearly labeled **hypothetical case**, not a fabricated personal employment claim.
 - **Expected artifact:** 90-second STAR answer, evidence and lessons.
+
+
+## OW-SIM-11 — Night-shift reliability and safety
+- **Learner:** Industrial Business Architect / Maintenance Solution Architect; **counterparts:** OW-P16 Asha Kulkarni and OW-P04 Dr. Lukas Weber.
+- **Business trigger:** A planned connected-maintenance pilot reaches a night shift where an equipment configuration record is incomplete.
+- **Opening:** Asha: “Your AI says the machine is safe to restart. Who signs the permit, and what happens when the network is down?”
+- **Known information:** Current process includes disconnected maintenance records and plant safety controls; neither AI nor cloud applications may authorize safety-critical actions.
+- **Hidden simulation-only information:** A shift handover document contains a configuration mismatch and an offline work-order delay. Reveal only after the learner asks about handover, asset ID, offline recovery or approval rights.
+- **Follow-up challenge:** COO: “What evidence proves the pilot does not increase production or personnel risk?”
+- **Discovery probes:** Asset serial/configuration, authoritative record, work permit, lockout/tagout, human approval, offline queue, local fallback, device identity, reconciliation, escalation and training coverage.
+- **Expected artifacts:** Swimlane for work-order-to-safe-return, requirements traceability, offline failure-mode tests, RACI, safety gate, technician usability criteria and pilot go/no-go recommendation.
+- **Acceptance experiment:** With simulated connectivity loss and a mismatched configuration, the technician cannot be instructed to restart; the discrepancy is escalated and reconciled before controlled release.
+- **Master trace:** OW-M03/04/10/12/17/18/19. **Scoring:** Apply the shared 100-point rubric in the [assessment template](assessment-template.md).
+
+## OW-SIM-12 — Outcome-based service contract negotiation
+- **Learner:** Enterprise Transformation Architect / Product and Service Strategy Lead; **counterparts:** OW-P09 Isabel Torres, OW-P13 Elena Brooks and OW-P03 Sofia Laurent.
+- **Business trigger:** The transport customer considers an uptime-based renewal after repeated equipment failures; OmniWorks lacks a fully reconciled asset-to-service digital thread.
+- **Opening:** Elena: “You want us to pay for uptime. Which assets count, who verifies availability, and who bears the cost when failures repeat?”
+- **Known information:** Fictional first-time fix baseline 72%, Year 3 target 90%; service revenue mix baseline 15%, Year 3 target 28%; figures are scenario targets, not established contract performance.
+- **Hidden simulation-only information:** Customer disputes downtime exclusions and CFO fears warranty/insurance overlap. Reveal only after the learner requests denominator, evidence sources, exclusions or financial treatment.
+- **Follow-up challenge:** Isabel: “Should we promise 99.9% uptime before instrumentation and baseline evidence are reliable?” CFO: “How do you avoid double counting subscription uplift and avoided service costs?”
+- **Discovery probes:** Covered asset population, criticality, contract boundary, availability formula, exclusions, telemetry quality, service response commitments, customer responsibilities, dispute resolution, cyber risk, SLA credits and exit rights.
+- **Expected artifacts:** Outcome-based service blueprint, proposed KPI definition and data lineage, contract assumption register, financial sensitivity worksheet and risk-aware pilot charter.
+- **Acceptance experiment:** Reconcile synthetic asset-event records against work orders and exclusions, calculate agreement-level uptime with documented assumptions, and refuse an unsubstantiated guarantee.
+- **Master trace:** OW-M02/07/08/10/12/14/17/20/22. **Scoring:** Apply the shared 100-point rubric in the [assessment template](assessment-template.md).

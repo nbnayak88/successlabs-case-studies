@@ -50,3 +50,8 @@ HR01 adopts a clearly labelled synthetic India pilot: 120 direct employees, 20 e
 ## HR10 Digital employee experience — domain case, 2026-12-04
 
 [HR10 domain case](hr/hr10-employee-experience.md) · synthetic teaching case adapted from the Energy structure.
+
+
+## HR11 Responsible workforce AI — domain case, 2026-12-04
+
+[HR11 domain case](hr/hr11-responsible-ai.md) · synthetic teaching case adapted from the Energy structure.

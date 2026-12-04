@@ -4,3 +4,4 @@
 - [HR06 — Learning and mobility](hr06-learning-mobility.md) (synthetic, 2026-12-04)
 
 [Workforce blueprint](../01-workforce.md)
+- [HR07 — Autonomous payroll](hr07-payroll.md) (synthetic, 2026-12-04)

@@ -23,3 +23,8 @@
 ## HR06 Learning and mobility — domain case, 2026-12-04
 
 [HR06 domain case](hr/hr06-learning-mobility.md) · synthetic teaching case adapted from the Energy structure.
+
+
+## HR07 Autonomous payroll — domain case, 2026-12-04
+
+[HR07 domain case](hr/hr07-payroll.md) · synthetic teaching case adapted from the Energy structure.
